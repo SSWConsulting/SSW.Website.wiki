@@ -1,6 +1,6 @@
 # Build the project:
 
-The project can be build locally with
+The project can be built locally with
 
 ```bash
 yarn build
