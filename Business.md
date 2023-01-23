@@ -1,5 +1,3 @@
-# Business
-
 The purpose of SSW.Website is to provide a central place for SSW to market their services and abilities to clients, users, potential employees and those interested in the latest technologies that professionals are using in the industry.
 
 ## The Problem
