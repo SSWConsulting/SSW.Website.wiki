@@ -1,7 +1,14 @@
 - Code compiles
 - Check GitHub tasks on PBI (if any)
 - Code passes all workflows
-- Code is squash-merged into main via a pull request that was approved by a 2nd developer
+- Pull Request flow is completed
+  - PR description has screenshots/video demonstrating change(s)
+  - Code has been checked by a 2nd developer
+  - Code is deployed to preview environment
+  - Preview environment is checked by another person (in both desktop and mobile layouts)
+  - UX changes are test passed by a designer
+  - SEO/Content changes are test passed by a marketing person
+  - Code is squash-merged into main
 - Pushed to production
 - Use @mentions (OR Send email) to notify Product Owner/PBI stakeholder that PBI is done (be sure to include screenshots/done video as proof)
 
