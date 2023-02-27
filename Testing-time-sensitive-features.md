@@ -4,5 +4,5 @@ If you want to bypass logic that avoids rendering content early:
 
 | Feature | How to bypass |
 | - | - |
-| Live banner | add `?liveBanner=1` to the URL |
-| Live stream widget (plays livestream with chat) | add `&liveStream=1` to the URL |
+| Homepage - Live banner | add `?liveBanner=1` to the URL |
+| Homepage - Live stream widget (plays livestream with chat) | add `&liveStream=1` to the URL |
