@@ -2,7 +2,7 @@
 - Check GitHub tasks on PBI (if any)
 - Code passes all workflows
 - Pull Request flow is completed
-  - PR description has screenshots/video demonstrating change(s)
+  - PR description has screenshots/video demonstrating change(s) (mobile and desktop view)
   - Code has been checked by a 2nd developer
   - Code is deployed to preview environment
   - Preview environment is checked by another person (in both desktop and mobile layouts)
