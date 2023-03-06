@@ -3,6 +3,7 @@
 - Code passes all workflows
 - Pull Request flow is completed
   - PR description has screenshots/video demonstrating change(s) (mobile and desktop view)
+  - URLs to affected pages are listed (to make it easier to review)
   - Code has been checked by a 2nd developer
   - Code is deployed to preview environment
   - Preview environment is checked by another person (in both desktop and mobile layouts)
