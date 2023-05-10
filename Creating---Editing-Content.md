@@ -4,7 +4,7 @@
 
 1. Log into Tina
    - Online
-     1. Navigate to [https://ssw.com.au/admin](ssw.com.au/admin)
+     1. Navigate to [https://ssw.com.au/admin](https://ssw.com.au/admin)
      1. Authenticate with your Tina credentials
      1. Create a new branch using the branch selector in the top left corner
    - Locally
