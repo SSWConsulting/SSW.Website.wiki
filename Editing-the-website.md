@@ -1,5 +1,7 @@
 # Creating/Editing content on the website
 
+See the demo - https://youtu.be/f7M5rRnLtJo
+
 ## Workflow
 
 1. Log into Tina
