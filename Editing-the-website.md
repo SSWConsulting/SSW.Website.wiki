@@ -2,6 +2,11 @@
 
 See the demo - https://youtu.be/f7M5rRnLtJo
 
+## Getting Access
+
+1. Request access by following this [SugarLearning item](https://my.sugarlearning.com/SSW/items/14302/how-to-request-access-to-various-systems)
+2. Accept invite once system admins have approved
+
 ## Workflow
 
 1. Log into Tina
