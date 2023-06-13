@@ -10,7 +10,9 @@
 ### Creating the opportunity 
 1. Navigate to https://ssw.com.au/admin
 2. Then navigate to "Opportunities" on the sidebar
-3. 
+3. Click "Create New" on the right hand side of the screen
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/6e245af8-a95d-4d87-b97a-e867699ae4b6)
+**Figure: Opportunities list**
 
 ### Adding the opportunity to the `/employment` page
 1. Click on "Employment Pages" in the sidebar
