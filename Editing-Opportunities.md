@@ -11,8 +11,16 @@
 1. Navigate to https://ssw.com.au/admin
 2. Then navigate to "Opportunities" on the sidebar
 3. Click "Create New" on the right hand side of the screen
+
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/6e245af8-a95d-4d87-b97a-e867699ae4b6)
+
 **Figure: Opportunities list**
+
+4. Fill out the form with the required information. 
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/f0ae4cb3-d67e-4350-8c70-76c479523671)
+
+**Figure: Opportunity input form**
 
 ### Adding the opportunity to the `/employment` page
 1. Click on "Employment Pages" in the sidebar
@@ -42,3 +50,5 @@
 **Figure: Selection of the previously created opportunity in a list**
 
 7. Press save, and your new opportunity should appear on the `/employment` page.
+
+**NOTE:** If the status of an opportunity is changed to filled, it will remain in the available positions section until you manually remove it from the opportunities list on `/employment`. 
