@@ -9,3 +9,4 @@ Go give them all a 👍
 * https://github.com/tinacms/tinacms/issues/3996
 * https://github.com/tinacms/tinacms/issues/3937
 * https://github.com/tinacms/tinacms/discussions/3998
+* https://github.com/tinacms/tinacms/issues/4013
