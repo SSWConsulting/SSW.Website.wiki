@@ -43,8 +43,8 @@ See the demo - https://youtu.be/f7M5rRnLtJo
 1. From there, simple make the changes you want via the left admin side-panel. Make sure to press the "Save" button once you've made your desired edits.
 ![Screenshot 2023-02-23 at 08 05 38](https://user-images.githubusercontent.com/25432120/220770595-dd7f9dfc-7686-4ab5-98e1-1f6ac37bb94d.png)
 
-# WIP: Editing and creating opportunities
-**TODO - {{Done video here}}**
+# Editing and creating opportunities
+Demo video: https://youtu.be/yyw82EXodcI
 
 ## Getting Access
 
