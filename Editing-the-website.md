@@ -43,7 +43,7 @@ See the demo - https://youtu.be/f7M5rRnLtJo
 1. From there, simple make the changes you want via the left admin side-panel. Make sure to press the "Save" button once you've made your desired edits.
 ![Screenshot 2023-02-23 at 08 05 38](https://user-images.githubusercontent.com/25432120/220770595-dd7f9dfc-7686-4ab5-98e1-1f6ac37bb94d.png)
 
-# Editing and creating opportunities
+# Editing and creating employment opportunities
 Demo video: https://youtu.be/yyw82EXodcI
 
 ## Getting Access
@@ -52,7 +52,7 @@ Demo video: https://youtu.be/yyw82EXodcI
 2. Accept invite once system admins have approved
 
 ## Workflow 
-### Creating the opportunity 
+### Creating the employment opportunity 
 1. Navigate to https://ssw.com.au/admin.
 2. Create a new branch by opening the branch menu in the top left corner. Then, enter the name of your new branch at the bottom of the dialogue.
 
@@ -69,15 +69,15 @@ Demo video: https://youtu.be/yyw82EXodcI
 
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/6e245af8-a95d-4d87-b97a-e867699ae4b6)
 
-**Figure: Opportunities list**
+**Figure: Employment Opportunities list**
 
 5. Fill out the form with the required information. 
 
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/f0ae4cb3-d67e-4350-8c70-76c479523671)
 
-**Figure: Opportunity input form**
+**Figure: Employment Opportunity input form**
 
-### Adding the opportunity to the `/employment` page
+### Adding the employment opportunity to the `/employment` page
 1. Click on "Employment Pages" in the sidebar
 2. Open the "index" page 
 
