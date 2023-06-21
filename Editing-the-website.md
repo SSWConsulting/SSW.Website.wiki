@@ -53,15 +53,25 @@ Demo video: https://youtu.be/yyw82EXodcI
 
 ## Workflow 
 ### Creating the opportunity 
-1. Navigate to https://ssw.com.au/admin
-2. Then navigate to "Opportunities" on the sidebar
-3. Click "Create New" on the right hand side of the screen
+1. Navigate to https://ssw.com.au/admin.
+2. Create a new branch by opening the branch menu in the top left corner. Then, enter the name of your new branch at the bottom of the dialogue.
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/97c2e796-050a-419e-85c9-f13fcb675908)
+
+**Figure:** Opening the branch menu
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/aa8b532e-616e-4b78-935c-d8eda9ac1fca)
+
+**Figure:** The branch menu
+
+3. Then navigate to "Opportunities" on the sidebar
+4. Click "Create New" on the right hand side of the screen
 
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/6e245af8-a95d-4d87-b97a-e867699ae4b6)
 
 **Figure: Opportunities list**
 
-4. Fill out the form with the required information. 
+5. Fill out the form with the required information. 
 
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/f0ae4cb3-d67e-4350-8c70-76c479523671)
 
@@ -94,6 +104,20 @@ Demo video: https://youtu.be/yyw82EXodcI
 
 **Figure: Selection of the previously created opportunity in a list**
 
-7. Press save, and your new opportunity should appear on the `/employment` page.
+7. Press save, then navigate to https://github.com/SSWConsulting/SSW.Website/pulls.
+
+8. Now, click "New Pull Request"
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/eb62497b-1954-4638-8bb9-7a70fb093d85)
+
+**Figure: Create a new pull request**
+
+9. Select the "compare: main" button on the right hand side of the arrow. Then, select the branch you created using TinaCMS.
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/8b0dc88c-ad37-493a-8a85-79c156f44c50)
+
+**Figure: Select your branch from the list and create the PR**
+
+10. Now, select "Create pull request", and request a reviewer for the PR. Once the PR has been approved, it will be merged into the GitHub repo, and your changes should show up on `/employment`.
 
 **NOTE:** If the status of an opportunity is changed to filled, it will remain in the available positions section until you manually remove it from the opportunities list on `/employment`. 
