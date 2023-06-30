@@ -121,3 +121,21 @@ Demo video: https://youtu.be/yyw82EXodcI
 10. Now, select "Create pull request", and request a reviewer for the PR. Once the PR has been approved, it will be merged into the GitHub repo, and your changes should show up on `/employment`.
 
 **NOTE:** If the status of an opportunity is changed to filled, it will remain in the available positions section until you manually remove it from the opportunities list on `/employment`. 
+
+# Adding new newsletters
+## Workflow 
+1. Navigate to https://ssw.com.au/admin.
+
+2. Navigate to "Newsletters" in the sidebar.
+
+3. Select the current year from the list of newsletters. 
+
+4. Click the plus button in the top right of the "Newsletters" section.
+
+5. Select the "New newsletter" item in the list. 
+
+6. Enter the month number, and then upload the HTML file. 
+
+7. Upload any corresponding images into the "Newsletters" folder and fill out the description field. 
+
+8. Click "Save", and then your changes will be reflected on the site!
