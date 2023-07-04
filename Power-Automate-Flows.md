@@ -17,7 +17,7 @@ We use the following solution for our flows:
 <img width="957" alt="Solution" src="https://github.com/SSWConsulting/SSW.Website/assets/71385247/479183af-1682-4247-b096-862dec29af82">
 
 
-**Figure: Steps to get on to `SSW Flow` solution** 
+**Figure: Steps to get on to `SSW Website` solution** 
 
 ### 3. Flows 
 Currently, we are using the following two flows for our website:
@@ -29,4 +29,4 @@ Currently, we are using the following two flows for our website:
 **Figure: Flows in the solutions**
 
 ### 4. Deployment 
-We are using CRM pipeline to deploy the `SSW FLOW` solution, Please follow the steps mentioned on - https://dev.azure.com/ssw2/SSW.CRM
+We are using CRM pipeline to deploy the `SSW Website` solution, Please follow the steps mentioned on - https://dev.azure.com/ssw2/SSW.CRM
