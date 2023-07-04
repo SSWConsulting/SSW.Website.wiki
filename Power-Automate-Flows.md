@@ -12,7 +12,7 @@ To effectively work with Power Automate flows, whether for new development or mo
 
 ### 2. Choose the right solution:
 We use the following solution for our flows: 
-- `SSW Flow` 
+- `SSW Website` 
  
 <img width="957" alt="Solution" src="https://github.com/SSWConsulting/SSW.Website/assets/71385247/479183af-1682-4247-b096-862dec29af82">
 
