@@ -13,8 +13,9 @@ To effectively work with Power Automate flows, whether for new development or mo
 ### 2. Choose the right solution:
 We use the following solution for our flows: 
 - `SSW Website` 
- 
-<img width="957" alt="Solution" src="https://github.com/SSWConsulting/SSW.Website/assets/71385247/479183af-1682-4247-b096-862dec29af82">
+
+
+<img width="957" alt="Solution" src="https://github.com/SSWConsulting/SSW.Website/assets/113034339/391896d4-c6b4-4cf1-b064-53b621d8071e">
 
 
 **Figure: Steps to get on to `SSW Website` solution** 
@@ -24,7 +25,7 @@ Currently, we are using the following two flows for our website:
  - `HTTP Trigger To Add Lead And Send Email` (Booking form)
  - `HTTP request : Sign adding contact to Marketing List` - Newsletter (Newsletters subscription)
 
-<img width="956" alt="Flows" src="https://github.com/SSWConsulting/SSW.Website/assets/71385247/b352cc8c-2c93-4d64-87ea-838df03958cb">
+<img width="956" alt="Flows" src="https://github.com/SSWConsulting/SSW.Website/assets/113034339/f814744f-b1a7-47c9-9ffd-f8c9f9a2c7a2">
 
 **Figure: Flows in the solutions**
 
