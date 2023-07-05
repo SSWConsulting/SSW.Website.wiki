@@ -109,6 +109,9 @@ Demo video: https://youtu.be/yyw82EXodcI
 **NOTE:** If the status of an opportunity is changed to filled, it will remain in the available positions section until you manually remove it from the opportunities list on `/employment`. 
 
 # Adding new newsletters
+## Demo Video
+https://youtu.be/lrgF3T7Y0Qs
+
 ## Workflow 
 1. Navigate to https://ssw.com.au/admin.
 
