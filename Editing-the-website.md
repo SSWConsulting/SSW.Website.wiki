@@ -115,21 +115,43 @@ https://youtu.be/lrgF3T7Y0Qs
 ## Workflow 
 1. Navigate to https://ssw.com.au/admin.
 
-2. Navigate to "Newsletters" in the sidebar.
+2. Open the branch selector window in the top-left hand corner.
 
-3. Select the current year from the list of newsletters. 
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/afd95a48-5a00-4a98-92f0-4c583c6a8c5b)
+**Figure: open the branch selector**
 
-4. Click the plus button in the top right of the "Newsletters" section.
+3. Create a new branch in the branch selector. It may take about 30 seconds to index the new branch after you create it. Once it has completed indexing, select the branch you created from the list. 
 
-5. Select the "New newsletter" item in the list. 
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/93b0b916-7d0b-49ef-9520-a538cc594053)
+**Figure: Creating a new branch in the branch selector**
 
-6. Enter the month number, and then upload the HTML file. 
+4. Click the sidebar icon on the left hand side of the screen, then navigate to "Newsletters".
 
-7. Upload any corresponding images into the "Newsletters" folder and fill out the description field. 
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/3f399b01-8765-409f-8604-a0f33b7d6eeb)
+**Figure: The "Newsletters" collection on the sidebar list
 
-8. Click "Save", and then [create a pull request](https://github.com/SSWConsulting/SSW.Website/wiki/Editing-the-website#create-a-pull-request)
+5. Select the current year from the list of newsletters. 
 
-9. Done - your changes will then be reflected on the site!
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/deafe18a-a5a4-44c6-bec8-f9192af6d56d)
+**Figure: Selecting the current year from the list**
+
+6. Click the "Create New" button in the top right of the "Newsletters" section.
+
+7. Select the "New newsletter" item in the list. 
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/e31c2d00-4d75-4e54-ba7e-0f08ac24b9c4)
+**Figure: creating a new newsletter item**
+
+8. Enter the month number, and then upload the HTML file. 
+
+9. Upload any corresponding images in the images field using the TinaCMS Media Manager folder and fill out the description field. 
+
+10. Click "Save", and then [create a pull request](https://github.com/SSWConsulting/SSW.Website/wiki/Editing-the-website#create-a-pull-request)
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/5c71ad0f-3bad-489d-addf-ed22e179957b)
+**Figure: adding the newsletter files + information"
+
+11. Done - your changes will then be reflected on the site!
 
 # Create a pull request 
 1. Navigate to https://github.com/SSWConsulting/SSW.Website/pulls.
