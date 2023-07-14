@@ -27,6 +27,7 @@ This is a list of all the components available in Tina.
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/14dd1c32-6719-4e84-b171-c7beb784c8e2)
 
 # Carousel
+A scrolling carousel of images.
 
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/1d5ab35c-89ce-4790-8036-1f89bbd1b366)
 
