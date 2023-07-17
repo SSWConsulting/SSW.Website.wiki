@@ -47,3 +47,34 @@ A scrolling carousel of images.
 
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/48b22eb7-7759-445e-aadd-aa5397927bc1)
 
+# Custom Image
+Allows you to embed a custom image into a rich text field.
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/64a2114f-1416-4135-adab-0678caca1af5)
+
+# Dynamic Column Layout
+Used to arrange content in columns.
+
+# Flag Image
+Used to add a flag image to a page.
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/d11ff754-0e37-4b9d-a001-92a1c52b43be)
+
+# Fixed Column Layout (2 Columns)
+Used to arrange content in 2 columns. You can embed other components into these columns.
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/c49bc595-ec39-4b34-9c8b-e32bd7c714eb)
+
+# Fixed Tabs Layout
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/65417c7b-c0ad-4f10-8f01-4fbf02e903fc)
+
+# Google Maps
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/31726067-ab1c-4d14-9f13-78d6ea81b846)
+
+# Hero
+> **⚠️ Warning**  
+> This component **CANNOT** be used inside a rich text field.
+
+# Internal Carousel
