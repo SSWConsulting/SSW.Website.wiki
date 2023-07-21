@@ -79,7 +79,7 @@ Used to arrange content in 2 columns. You can embed other components into these 
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/929fa38b-53b7-4aa7-8083-281bb60064b6)
 
 # Newsletter Table
-Table that displays past newsletters and can not be used to display anything else.
+Table that displays past newsletters and cannot be used to display anything else.
 
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/9a8cc4bf-10f8-4dcb-bfbc-0a44b886153d)
 
@@ -99,7 +99,61 @@ Displays a count down to an event that recurs on the same day each week.
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/a803626a-12bd-4922-920e-34490121ecb2)
 
 # Table Layout
+Creates a table using markdown.
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/4ed43517-8af4-49b1-b931-e89ce8c81352)
 
 # Training Information
 
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/dcfc956e-2d91-4696-a3a7-a785e2b045c8)
+
+# Training Learning Outcomes
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/7813ea42-f4a4-4063-9439-53f1f21b2c43)
+
+# Tweet Embed
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/13f274b5-03b8-4333-88a8-f8a39d6f99db)
+
+# Upcoming Events
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/33d542d9-78c5-4477-bddd-bd52d48c3187)
+
+# Utility Button
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/2553cf75-72a3-4e1f-a1e0-56c20407f50f)
+
+# Vertical Image Layout
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/dbf67e2d-7362-4726-a760-9a9ee8903bc3)
+
+# List Item
+An item in a list.
+
+# Video Embed
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/1c03e6b3-8e22-419c-8fe1-e806761303fa)
+
+# Events Booking
+> **⚠️ Warning**  
+> This component **CANNOT** be used inside a rich text field.
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/4ae9f34b-4a30-410f-a3e7-5a77a2a32814)
+
+# Presenters
+> **⚠️ Warning**  
+> This component **CANNOT** be used inside a rich text field.
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/3cb52211-91ee-4445-ba43-1bd30cb1f870)
+
+# Locations
+> **⚠️ Warning**  
+> This component **CANNOT** be used inside a rich text field.
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/7adae7df-5283-46a7-ae94-8ae00dd298a9)
+
+# Agenda
+> **⚠️ Warning**  
+> This component **CANNOT** be used inside a rich text field.
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/10693364/18b1db19-0cdf-4d60-a3d4-89e4d4b01c25)
