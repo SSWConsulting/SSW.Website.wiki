@@ -49,7 +49,7 @@ query {{ UNIQUE_NAME_HERE }}ContentQuery($relativePath: String!) {
 }
 ```
 
-5. Now, create a `[filename].tsx` file in the `pages` folder, aligning to what you want the parent path to be. For example, placing a `[filename].tsx` in the `pages/company` directory will result in a URL that aligns to `/company/[slug]`. This slug value will be passed to the page component contained within `[filename].tsx`. We want to use the GraphQL query we have just written to fetch data for the page in the `getStaticProps` function, which allows for static site generation (SSG). Here is a basic template for creating a new `[filename].tsx` file:
+5. Now, create a `[filename].tsx` file in the `pages` folder, aligning to what you want the parent path to be. For example, placing a `[filename].tsx` in the `pages/company` directory will result in a URL that aligns to `/company/[slug]`. This slug value will be passed to the page component contained within `[filename].tsx`. We want to use the GraphQL query we have just written to fetch data for the page in the `getStaticProps` function, which allows for static site generation (SSG). Here is a basic template for creating a new `[filename].tsx` file (remembering to replace {{ UNIQUE_NAME_HERE }}):
 
 ```tsx
 import { InferGetStaticPropsType } from "next";
@@ -78,8 +78,8 @@ export default function Page(
         <SEO seo={pageData.seo} />
         <Container> 
           <TinaMarkdown
-            components={industryRenderer}
-            content={pageData._body}
+            components={componentRenderer}
+            content={data.{{ UNIQUE_NAME_HERE }}._body}
           />
         </Container>
         <BuiltOnAzure data={{ backgroundColor: "lightgray" }} />
@@ -90,7 +90,7 @@ export default function Page(
 }
 
 export const getStaticProps = async ({ params }) => {
-  const tinaProps = await client.queries.industryContentQuery({
+  const tinaProps = await client.queries.{{ UNIQUE_NAME_HERE }}ContentQuery({
     relativePath: `${params.filename}.mdx`,
   });
 
@@ -108,9 +108,9 @@ export const getStaticProps = async ({ params }) => {
 };
 
 export const getStaticPaths = async () => {
-  const pagesListData = await client.queries.industryConnection();
+  const pagesListData = await client.queries.{{ UNIQUE_NAME_HERE }}Connection();
   return {
-    paths: pagesListData.data.industryConnection.edges.map((page) => ({
+    paths: pagesListData.data.{{ UNIQUE_NAME_HERE }}Connection.edges.map((page) => ({
       params: { filename: page.node._sys.filename },
     })),
     fallback: false,
