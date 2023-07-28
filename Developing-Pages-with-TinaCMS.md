@@ -12,7 +12,7 @@ import type { Collection } from "tinacms";
 import * as Schemas from "../../components/blocks";
 import { seoSchema } from "../../components/util/seo";
 
-export const eventsSchema: Collection = {
+export const {{ UNIQUE_NAME_HERE }}Schema: Collection = {
   label: "{{ LABEL_HERE }}",
   name: "{{ UNIQUE_NAME_HERE }}",
   format: "mdx",
@@ -33,3 +33,7 @@ export const eventsSchema: Collection = {
     },
   ]
 ```
+
+For more information on fields and field types, visit https://tina.io/docs/reference/fields/.
+
+3. Then import the previously defined schema variable in the `.tina/config.tsx` file, and add it to the collections array. The order of the schema variables in this array is very important, as this is the order that the collections show up in the TinaCMS sidebar. 
