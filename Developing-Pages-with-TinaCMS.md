@@ -117,3 +117,5 @@ export const getStaticPaths = async () => {
   };
 };
 ```
+
+This should allow you to be able to access your new route, feel free to play around with what other fields you can add to the collection apart from a body `rich-text`. 
