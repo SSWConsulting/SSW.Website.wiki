@@ -49,4 +49,71 @@ query {{ UNIQUE_NAME_HERE }}ContentQuery($relativePath: String!) {
 }
 ```
 
-5.  
+5. Now, create a `[filename].tsx` file in the `pages` folder, aligning to what you want the parent path to be. For example, placing a `[filename].tsx` in the `pages/company` directory will result in a URL that aligns to `/company/[slug]`. This slug value will be passed to the page component contained within `[filename].tsx`. We want to use the GraphQL query we have just written to fetch data for the page in the `getStaticProps` function, which allows for static site generation (SSG). Here is a basic template for creating a new `[filename].tsx` file:
+
+```tsx
+import { InferGetStaticPropsType } from "next";
+import { SEO } from "../../components/util/seo";
+import { Container } from "../components/util/container";
+import { Layout } from "../components/layout";
+import { componentRenderer } from "../components/blocks/mdxComponentRenderer";
+import { TinaMarkdown } from "tinacms/dist/rich-text";
+import { client } from "../.tina/__generated__/client";
+import { tinaField, useTina } from "tinacms/dist/react";
+
+export default function Page(
+  props: InferGetStaticPropsType<typeof getStaticProps>
+) {
+  const { data } = useTina({
+    data: props.data,
+    query: props.query,
+    variables: props.variables,
+  });
+
+  return (
+    <RecaptchaContext.Provider
+      value={{ recaptchaKey: props.env.GOOGLE_RECAPTCHA_SITE_KEY }}
+    >
+      <Layout>
+        <SEO seo={pageData.seo} />
+        <Container> 
+          <TinaMarkdown
+            components={industryRenderer}
+            content={pageData._body}
+          />
+        </Container>
+        <BuiltOnAzure data={{ backgroundColor: "lightgray" }} />
+      </Layout>
+      <SuccessToast />
+    </RecaptchaContext.Provider>
+  );
+}
+
+export const getStaticProps = async ({ params }) => {
+  const tinaProps = await client.queries.industryContentQuery({
+    relativePath: `${params.filename}.mdx`,
+  });
+
+  return {
+    props: {
+      data: tinaProps.data,
+      query: tinaProps.query,
+      variables: tinaProps.variables,
+      env: {
+        GOOGLE_RECAPTCHA_SITE_KEY:
+          process.env.GOOGLE_RECAPTCHA_SITE_KEY || null,
+      },
+    },
+  };
+};
+
+export const getStaticPaths = async () => {
+  const pagesListData = await client.queries.industryConnection();
+  return {
+    paths: pagesListData.data.industryConnection.edges.map((page) => ({
+      params: { filename: page.node._sys.filename },
+    })),
+    fallback: false,
+  };
+};
+```
