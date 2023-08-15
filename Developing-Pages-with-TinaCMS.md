@@ -43,7 +43,7 @@ For more information on fields and field types, visit https://tina.io/docs/refer
 ```graphql
 query {{ UNIQUE_NAME_HERE }}ContentQuery($relativePath: String!) {
   ...LayoutQueryFragment
-  events(relativePath: $relativePath) {
+  {{ UNIQUE_NAME_HERE }}(relativePath: $relativePath) {
     ...{{ UNIQUE_NAME_HERE (except capitalise the first letter) }}Parts
   }
 }
