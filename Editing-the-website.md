@@ -73,11 +73,11 @@ Demo video: https://youtu.be/yyw82EXodcI
 
 5. Fill out the form with the required information. 
 
-![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/f0ae4cb3-d67e-4350-8c70-76c479523671)
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/aa8673c9-c125-4614-93fd-7d556fd49ce5)
 
 **Figure: Employment Opportunity input form**
 
-### Adding the employment opportunity to the `/employment` page
+### Setting the job opportunity to available on the `/employment` page
 1. Click on "Employment Pages" in the sidebar
 2. Open the "index" page 
 
@@ -105,8 +105,6 @@ Demo video: https://youtu.be/yyw82EXodcI
 **Figure: Selection of the previously created opportunity in a list**
 
 7. Click "Save", and then [create a pull request](https://github.com/SSWConsulting/SSW.Website/wiki/Editing-the-website#create-a-pull-request)
-
-**NOTE:** If the status of an opportunity is changed to filled, it will remain in the available positions section until you manually remove it from the opportunities list on `/employment`. 
 
 # Adding new newsletters
 ## Demo Video
