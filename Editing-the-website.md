@@ -1,6 +1,11 @@
 # Creating/Editing content on the website
 
-[![See the demo](https://img.youtube.com/vi/zrQ07-a-BwY/0.jpg)](https://www.youtube.com/watch?v=zrQ07-a-BwY)
+**Watch the demo:**
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=zrQ07-a-BwY" target="_blank">
+![image](https://github.com/SSWConsulting/SSW.Website/assets/71385247/10ebec3f-9108-41b0-9bf4-c572ad1dd1b4)
+
+
+</a>
 
 ## Getting Access
 
