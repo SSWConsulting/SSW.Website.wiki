@@ -1,7 +1,7 @@
 # Creating/Editing content on the website
 
 **Watch the demo:**
-<a href="https://youtu.be/j_1kkAOxLv4" target="_blank">
+<a href="https://youtu.be/K0WVfM7yCKg" target="_blank">
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/71385247/10ebec3f-9108-41b0-9bf4-c572ad1dd1b4)
 </a>
 
