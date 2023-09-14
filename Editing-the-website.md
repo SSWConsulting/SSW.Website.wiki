@@ -1,6 +1,6 @@
 # Creating/Editing content on the website
 
-See the demo - https://youtu.be/zrQ07-a-BwY
+[![See the demo](https://img.youtube.com/vi/zrQ07-a-BwY/0.jpg)](https://www.youtube.com/watch?v=zrQ07-a-BwY)
 
 ## Getting Access
 
