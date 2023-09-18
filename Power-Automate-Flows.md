@@ -22,10 +22,19 @@ We use the following solution for our flows:
 
 ### 3. Flows 
 Currently, we are using the following two flows for our website:
- - `HTTP Trigger To Add Lead And Send Email` (Booking form)
- - `HTTP request : Sign adding contact to Marketing List` - Newsletter (Newsletters subscription)
+ - `HTTP Trigger to add Lead`
+ 
+    This is responsible for creating a lead in CRM
 
-<img width="956" alt="Flows" src="https://github.com/SSWConsulting/SSW.Website/assets/113034339/f814744f-b1a7-47c9-9ffd-f8c9f9a2c7a2">
+ - `HTTP request : Sign adding contact to Marketing List` - Newsletter (Newsletters subscription)
+ - `Email Notification - When Lead is created`
+
+    This is responsible for sending an email notification when a lead is created in CRM
+ - `Weekly - Create a test Lead`
+
+    This is responsible for sending the test lead to the flows  
+
+<img width="959" alt="TotalFlowsInCRMForWebsite" src="https://github.com/SSWConsulting/SSW.Website/assets/71385247/b0339fdd-876a-45f1-a0d6-ade552aaf92f">
 
 **Figure: Flows in the solutions**
 
