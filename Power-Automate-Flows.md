@@ -30,9 +30,9 @@ Currently, we are using the following two flows for our website:
  - `Email Notification - When Lead is created`
 
     This is responsible for sending an email notification when a lead is created in CRM
- - `Weekly - Create a test Lead`
+ - `Weekly - Check a test lead Email`
 
-    This is responsible for sending the test lead to the flows  
+    This is responsible for verifying that lead emails are correctly delivered to the Account Manager's inbox. 
 
 <img width="959" alt="TotalFlowsInCRMForWebsite" src="https://github.com/SSWConsulting/SSW.Website/assets/71385247/b0339fdd-876a-45f1-a0d6-ade552aaf92f">
 
