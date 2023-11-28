@@ -14,7 +14,8 @@ SSW.com is set up to redirect to various region-specific sites:
 
 This ensures a tailored and efficient user experience for visitors from different geographic locations. 
 
-For a detailed explanation and walkthrough of how this redirection is configured and functions, watch our explanatory video on YouTube: 
+For a detailed explanation and walkthrough of how this redirection is configured and functions, watch our explanatory video on YouTube: <https://youtu.be/5IgeudbO_q0>
+
 <a href="https://youtu.be/5IgeudbO_q0" target="_blank">
 ![image](https://img.youtube.com/vi/5IgeudbO_q0/maxresdefault.jpg)
 </a>
