@@ -18,5 +18,5 @@ For a detailed explanation and walkthrough of how this redirection is configured
 
 ## <https://www.youtube.com/watch?v=5IgeudbO_q0>
 <a href="https://www.youtube.com/watch?v=5IgeudbO_q0" target="_blank">
-![image](https://img.youtube.com/vi/5IgeudbO_q0/maxresdefault.jpg)
+  <img src="https://img.youtube.com/vi/5IgeudbO_q0/maxresdefault.jpg">
 </a>
