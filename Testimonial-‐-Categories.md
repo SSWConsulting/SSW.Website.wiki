@@ -19,7 +19,7 @@ This category is used on our consulting page under the URI `netug/brisbane` and 
 1. **User-Group-Sydney**<br>
 This category is used on our consulting page under the URI `netug/sydney` and it can be edited through Tina using the `User Group` template.
 1. **User-Group**<br>
-We utilize this category for our user group page when there is no category specified for that page and it can be specified through `Tina` using `User Group` template.
+This category is used for user group pages when there is no category specified for that page and it can be updated through `Tina` using `User Group` template.
 1. **Video**<br>
 This category is used on our consulting page under the URI `consulting/video-production/*` and it can be edited through Tina using the `Video Production` template.
 1. **Web-Development** <br>
