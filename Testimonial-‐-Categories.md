@@ -1,26 +1,26 @@
-For testimonials, we have organized multiple categories to showcase them on different pages of the website based on their relevant content. The categories are as follows:
+To present testimonials, multiple categories have been organized, each featured on different pages of the website according to their relevant content. The categories are as follows:
 
 1. **Blazor**<br>
-We utilize this category for our consulting page named `consulting/blazor` and it can be edited through `Tina` using `Consulting` template.
+This category is used on our consulting page under the URI `consulting/blazor` and it can be edited through Tina using the `Consulting` template.
 1. **Brainstorming**<br>
-We utilize this category for our consulting page named `consulting/brainstorming` and it can be edited through `Tina` using `Consulting` template.
+This category is used on our consulting page under the URI `consulting/brainstorming` and it can be edited through Tina using the `Consulting` template.
 1. **Chinafy**<br>
-We utilize this category for our consulting page named `consulting/chinafy-app` and it can be edited through `Tina` using `Consulting` template.
+This category is used on our consulting page under the URI `consulting/chinafy-app` and it can be edited through Tina using the `Consulting` template.
 1. **Clean-Architecture**<br>
-We utilize this category for our event page named `events/clean-architecture-workshop` and it can be edited through `Tina` using `Event` template.
+This category is used on our consulting page under the URI `events/clean-architecture-workshop` and it can be edited through Tina using the `Event` template.
 1. **General**<br>
-We utilize this category for our consulting pages.
+This category is used for our consulting pages when there is no specified category.
 1. **Internship**<br>
-We utilize this category for our internship page named `training/internship-fullstack` and it can be edited through `Tina` using `Training` template.
+This category is used on our consulting page under the URI `training/internship-fullstack` and it can be edited through Tina using the `Training` template.
 1. **Miscellaneous**<br>
-We utilize this category for showing random testimonials.
+This category is used for showing random testimonials.
 1. **User-Group-Brisbane**<br>
-We utilize this category for our user group page named `netug/brisbane` and it can be edited through `Tina` using `User Group` template.
+This category is used on our consulting page under the URI `netug/brisbane` and it can be edited through Tina using the `User Group` template.
 1. **User-Group-Sydney**<br>
-We utilize this category for our user group page named `netug/sydney` and it can be edited through Tina using User Group template.
+This category is used on our consulting page under the URI `netug/sydney` and it can be edited through Tina using the `User Group` template.
 1. **User-Group**<br>
 We utilize this category for our user group page when there is no category specified for that page and it can be specified through `Tina` using `User Group` template.
 1. **Video**<br>
-We utilize this category for `consulting/video-production/*` pages and can be edited through `Tina` using `Video Production` template.
+This category is used on our consulting page under the URI `consulting/video-production/*` and it can be edited through Tina using the `Video Production` template.
 1. **Web-Development** <br>
-We utilize this category for our consulting page named `consulting/web-applications` and it can be edited through `Tina` using `Consulting` template.
+This category is used on our consulting page under the URI `consulting/web-applications` and it can be edited through Tina using the `Consulting` template.
