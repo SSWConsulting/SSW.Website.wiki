@@ -3,7 +3,7 @@ To present testimonials, multiple categories have been organized, each featured 
 1. `consulting/blazor`  
   Shows max `3` testimonials `randomized` from the `Blazor` category
 
-1. `consulting/brainstorming`
+1. `consulting/brainstorming`  
 Shows max `3` testimonials `randomized` from the `Brainstorming` category
 
 1. `consulting/chinafy-app`  
@@ -24,8 +24,8 @@ Shows max `3` testimonials `randomized` from the `Video` category
 1. `netug/sydney`  
 Shows max `3` testimonials `randomized` from the `User-Group-Sydney` category
 
-1. `netug/*` (Default added with each User Group page)  
-Shows max `3` testimonials `randomized` from the `User-Group` category
+1. `netug/*`  
+Shows max `3` testimonials `randomized` from the `User-Group` category by default added in all User Group pages 
 
 1. `training/internship-fullstack`    
 Shows max `3` testimonials `ordered` from the `Internship` category
