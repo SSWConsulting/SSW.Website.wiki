@@ -170,3 +170,19 @@ https://youtu.be/lrgF3T7Y0Qs
 **Figure: Select your branch from the list and create the PR**
 
 4. Now, select "Create pull request", and request a reviewer for the PR. Once the PR has been approved, it will be merged into the GitHub repo, and your changes should show up on the website.
+
+# Editing the Megamenu With Visual Editing 
+
+1. Navigate to [ssw.com.au/admin](https://www.ssw.com.au/admin) and follow the standard TinaCMS branching workflow stated above (steps underneath Creating/Editing content on the website). 
+
+2. Click the home icon in the upper left corner of the page. 
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/187804d1-a5bb-4280-bb85-dc884df64b94)
+**Figure: the home icon to navigate to the list of data used on the page**
+
+3. Select `content/megamenu/menu.json` from the list. 
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/fe5bb7f2-7797-4c06-aa2c-95096d234747)
+**Figure: the list of data that is used on the page** 
+
+4. Now, you can edit items on the menu and see them instantly reflected on the page. 
