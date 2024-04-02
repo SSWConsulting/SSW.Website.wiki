@@ -17,7 +17,8 @@ Here are the places where SharePoint data is currently used:
     ![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/9a96042e-3a31-4226-b302-ee82ee8f0a1c)
     **Figure: The events list with data sourced from SharePoint**
 
-    This data is fetched when the user loads the page, so when data is updated in SharePoint, it will instantly be reflected.
+    This data is fetched when the user loads the page - but is cached. Data loaded here can last ~1 hour. 
 
+3. .NET UG Pages - [`/netug/sydney`](https://www.ssw.com.au/netug/sydney), [`/netug/melbourne`](https://www.ssw.com.au/netug/melbourne), [`/netug/brisbane`](https://www.ssw.com.au/netug/brisbane), etc.
 
 # How To Edit SharePoint events 
