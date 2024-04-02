@@ -14,7 +14,7 @@ Here are the places where SharePoint data is currently used:
     This data is fetched when the user loads the page, so when data is updated in SharePoint, it will instantly be reflected.
 
 2. Events Index Page - [`/events`](https://www.ssw.com.au/events)
-    ![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/685038e5-0d2a-44a9-a828-3262a61f22bc)
+    ![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/9a96042e-3a31-4226-b302-ee82ee8f0a1c)
     **Figure: The events list with data sourced from SharePoint**
 
     This data is fetched when the user loads the page, so when data is updated in SharePoint, it will instantly be reflected.
