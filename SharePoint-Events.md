@@ -8,8 +8,9 @@ Here are the places where SharePoint data is currently used:
 
 1. Homepage - [`/`](https://www.ssw.com.au/events)
     
-    ![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/685038e5-0d2a-44a9-a828-3262a61f22bc)
-    **Figure: The events panel with upcoming events sourced from SharePoint**
+    
+    ![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/4d39cbee-5891-41c4-a4ab-a7a3029046f0)
+    **Figure: The homepage events list with labelled SharePoint fields**
 
     This data is fetched when the user loads the page, so when data is updated in SharePoint, it will instantly be reflected.
 
