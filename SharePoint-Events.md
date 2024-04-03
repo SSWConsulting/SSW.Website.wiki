@@ -25,3 +25,15 @@ Here are the places where SharePoint data is currently used:
     **Figure: .NET UG page at https://www.ssw.com.au/netug/sydney with labelled SharePoint fields**
 
 # How To Edit SharePoint events 
+
+1. Navigate to the Events Calendar on the SSW Events SharePoint site, which can be found here: https://sswcom.sharepoint.com/sites/Events/Lists/Events/Events%20Calendar.
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/3cf0a39d-849c-492e-8cb8-3dc28c0556f9)
+**Figure: SSW Events Calendar on SharePoint - https://sswcom.sharepoint.com/sites/Events/Lists/Events/Events%20Calendar**
+
+2. If you don't have access, request access by following the steps in the SugarLearning item: https://my.sugarlearning.com/SSW/items/14302/how-to-request-access-to-various-systems.
+
+3. After you have access, any edits you make on events showing in the calendar will show up on the pages mentioned above. 
+
+![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/ec417fbe-8faa-4ec9-9510-30aa5fdb040c)
+**Figure: Editing experience on SharePoint - you can see what fields correspond to which elements on pages above**
