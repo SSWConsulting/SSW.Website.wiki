@@ -1,5 +1,3 @@
-**TODO - Harry: Complete this page as per https://github.com/SSWConsulting/SSW.Website/issues/2249**
-
 # Background
 
 Currently, while most of the data on the site is sourced TinaCMS, there are still some parts using data from SharePoint. 
