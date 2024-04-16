@@ -109,6 +109,31 @@ Demo video: https://youtu.be/yyw82EXodcI
 
 7. Click "Save", and then [create a pull request](https://github.com/SSWConsulting/SSW.Website/wiki/Editing-the-website#create-a-pull-request)
 
+# Updating newsletter sign up form
+We are using JotForm to render the sign up form and capture form submissions.
+
+These submissions are added to our mailing list by a Power Automate flow.
+
+## Updating the form UI
+1. Visit and sign in with credentials from Keeper
+2. Select "SSW Newsletter signup form" and "Edit"
+
+- You can make simple changes to text and colors on the Build page:
+![image](https://github.com/SSWConsulting/SSW.Website/assets/87786621/7e7d0643-c3e4-42cc-a60b-49fb6ddb2c0e)
+**Figure: Build mode of the form**
+
+- More in depth changes + injecting CSS can be done via "Advanced Designer":
+![image](https://github.com/SSWConsulting/SSW.Website/assets/87786621/cb0661ae-5222-4cea-8317-caea26d699a7)
+**Figure: Advanced Designer mode of the form**
+
+- Changes are automatically saved and affect the live version of this form as you work with it so pay attention whilst making changes. Previous changes are tracked and can be reverted to if required by clicking the circle-arrow next to the save information:
+![image](https://github.com/SSWConsulting/SSW.Website/assets/87786621/c9b217bf-d626-460a-98ca-aefe8f8735ff)
+**Figure: Revisions being tracked**
+
+- Explore more options using the "Settings" and "Publish" tabs:
+![image](https://github.com/SSWConsulting/SSW.Website/assets/87786621/14fcb662-6d2d-4504-9684-94b02f82de21)
+**Figure: Various settings of the form**
+
 # Adding new newsletters
 ## Demo Video
 https://youtu.be/lrgF3T7Y0Qs
