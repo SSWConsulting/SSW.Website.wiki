@@ -7,8 +7,8 @@
   - Code has been checked by a 2nd developer
   - Code is deployed to preview environment
   - Preview environment is checked by another person (in both desktop and mobile layouts)
-  - UX changes are test passed by a designer
-  - SEO/Content changes are test passed by a marketing person
+  - ⚠️  UX changes are test passed by a designer
+  - ⚠️  SEO/Content changes are test passed by a marketing person
   - Code is squash-merged into main
 - Pushed to production
 - If new components added, the [Available Tina Components](https://github.com/SSWConsulting/SSW.Website/wiki/Available-Tina-Components) wiki page has been updated
