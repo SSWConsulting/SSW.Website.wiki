@@ -1,4 +1,6 @@
-SSW Website - Accessing and Editing the HTML Archive 
+To ensure the preservation of important data and maintain the history of SSW.Website project, the remaining ASPX pages have been moved to an "Archived" folder
+{{ ADD LINK }}
+within the new solution. This strategic relocation is part of our transition plan as we prepare to shut down the old server. By archiving these pages, we guarantee that no data is lost during the migration. This document serves as a guide for accessing and making any necessary changes to these archived pages.
 
 1.	As per https://my.sugarlearning.com/SSW/items/14302/how-to-request-access-to-various-systems, request the “Contributor” role from Sysadmins for the following Blob Storage account:
 https://portal.azure.com/#@sswcom.onmicrosoft.com/resource/subscriptions/b8b18dcf-d83b-47e2-9886-00c2e983629e/resourceGroups/ssw.com.au/providers/Microsoft.Storage/storageAccounts/stsswwebsitezjkojq27uhqb/overview 
