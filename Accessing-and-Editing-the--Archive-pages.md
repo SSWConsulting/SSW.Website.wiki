@@ -26,6 +26,7 @@ If you can see an “Upload” button on the utility bar and no error messages r
 
 7. You should be able to **view**, **upload** and **delete** files stored on ssw.com.au/history using Azure Storage Explorer  
 
-   If you are having any problems with this, you can let me (Harry R) know and I’ll help you out. 😊
-
    ![Picture4](https://github.com/SSWConsulting/SSW.Website/assets/106663901/a0fa3859-e583-4025-9700-08eb694af716)
+---
+
+⚠️ If you are having any problems with this, you can let me (Harry R) know and I’ll help you out. 😊
