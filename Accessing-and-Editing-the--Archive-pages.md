@@ -22,11 +22,11 @@ If you can see an “Upload” button on the utility bar and no error messages r
    ![Picture3](https://github.com/SSWConsulting/SSW.Website/assets/106663901/a1513222-106e-44e0-a7b6-1ce4a5e521c6)  
    **Figure: Hamburger menu**
 
-6. Search for the Azure Storage account starting with “stsswwebsite” in the explorer, and double click the “$web” container:
-
-7. You should be able to **view**, **upload** and **delete** files stored on ssw.com.au/history using Azure Storage Explorer  
-
+6. Search for the Azure Storage account starting with “stsswwebsite” in the explorer, and double click the “$web” container   
    ![Picture4](https://github.com/SSWConsulting/SSW.Website/assets/106663901/a0fa3859-e583-4025-9700-08eb694af716)
+
+7. You should be able to **view**, **upload** and **delete** files stored on [ssw.com.au/archive](https://ssw.com.au/archive) using Azure Storage Explorer  
+
 ---
 
 ⚠️ If you are having any problems with this, you can let me (Harry R) know and I’ll help you out. 😊
