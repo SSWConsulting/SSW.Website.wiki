@@ -9,7 +9,6 @@ This strategic relocation is part of our transition plan as we prepare to shut d
 If you can see an “Upload” button on the utility bar and no error messages relating to access control, then you have the correct access to the Blob Storage account. 
 
   ![Picture1](https://github.com/SSWConsulting/SSW.Website/assets/106663901/8e7fadd9-dfe4-455e-b9fb-d0788c789cdc)
-
   **Figure: Containers view of the “$web” container on the archive Azure Storage Account**
 
 3. [Download Azure Storage Explorer](https://azure.microsoft.com/en-au/products/storage/storage-explorer)
