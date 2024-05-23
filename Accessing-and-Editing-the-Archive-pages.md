@@ -4,7 +4,7 @@ To ensure the preservation of important data and maintain the history of SSW.Web
 This strategic relocation is part of our transition plan as we prepare to shut down the old server. By archiving these pages, we guarantee that no data is lost during the migration. This document serves as a guide for accessing and making any necessary changes to these archived pages.
 
 1. As per [📖 How to Request Access to Various Systems](https://my.sugarlearning.com/SSW/items/14302/how-to-request-access-to-various-systems), request the “Contributor” role from Sysadmins for the following Blob Storage account:
-[stsswwebsitezjkojq27uhqb Storage Account](https://portal.azure.com/#@sswcom.onmicrosoft.com/resource/subscriptions/b8b18dcf-d83b-47e2-9886-00c2e983629e/resourceGroups/ssw.com.au/providers/Microsoft.Storage/storageAccounts/stsswwebsitezjkojq27uhqb/overview)
+[stsswwebsitezjkojq27uhqb](https://portal.azure.com/#@sswcom.onmicrosoft.com/resource/subscriptions/b8b18dcf-d83b-47e2-9886-00c2e983629e/resourceGroups/ssw.com.au/providers/Microsoft.Storage/storageAccounts/stsswwebsitezjkojq27uhqb/overview)
 2. Check you can access the Blob Storage container storing the HTML files by selecting: **Containers | $web**.   
 If you can see an “Upload” button on the utility bar and no error messages relating to access control, then you have the correct access to the Blob Storage account. 
 
