@@ -12,21 +12,20 @@ If you can see an “Upload” button on the utility bar and no error messages r
    **Figure: Containers view of the “$web” container on the archive Azure Storage Account**
 
 3. [Download Azure Storage Explorer](https://azure.microsoft.com/en-au/products/storage/storage-explorer)
-4. Once installed, launch Azure Storage Explorer and select “Sign in with Azure”, which will then prompt you to choose which Azure environment. Select “Azure” and then “Next”, and then you will be able to sign in with your SSW login. 
+4. Once installed, launch Azure Storage Explorer and select “Sign in with Azure”, which will then prompt you to choose which Azure environment. Select Azure | Next, and sign in with your SSW credentials 
 
    ![Picture2](https://github.com/SSWConsulting/SSW.Website/assets/106663901/8dbf0142-e189-4184-bc9e-765006db619b)  
    **Figure: Azure Storage Explorer splash screen**
 
 5. Select the hamburger menu at the top of the sidebar. 
 
-![Picture3](https://github.com/SSWConsulting/SSW.Website/assets/106663901/a1513222-106e-44e0-a7b6-1ce4a5e521c6)
-
-**Figure: Hamburger menu**
+   ![Picture3](https://github.com/SSWConsulting/SSW.Website/assets/106663901/a1513222-106e-44e0-a7b6-1ce4a5e521c6)  
+   **Figure: Hamburger menu**
 
 6. Search for the Azure Storage account starting with “stsswwebsite” in the explorer, and double click the “$web” container:
 
-7. You should be able to **view**, **upload** and **delete** files stored on ssw.com.au/history using Azure Storage Explorer. 
+7. You should be able to **view**, **upload** and **delete** files stored on ssw.com.au/history using Azure Storage Explorer  
 
-If you are having any problems with this, you can let me (Harry R) know and I’ll help you out. 😊
+   If you are having any problems with this, you can let me (Harry R) know and I’ll help you out. 😊
 
-![Picture4](https://github.com/SSWConsulting/SSW.Website/assets/106663901/a0fa3859-e583-4025-9700-08eb694af716)
+   ![Picture4](https://github.com/SSWConsulting/SSW.Website/assets/106663901/a0fa3859-e583-4025-9700-08eb694af716)
