@@ -28,5 +28,3 @@ If you can see an “Upload” button on the utility bar and no error messages r
 7. You should be able to **view**, **upload** and **delete** files stored on [ssw.com.au/archive](https://ssw.com.au/archive) using Azure Storage Explorer  
 
 ---
-
-⚠️ If you are having any problems with this, you can let me (Harry R) know and I’ll help you out. 😊
