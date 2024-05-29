@@ -25,10 +25,10 @@ Here are the places where SharePoint data is currently used:
 
 # How To Edit SharePoint events 
 
-1. Navigate to the Events Calendar on the SSW Events SharePoint site, which can be found here: https://sswcom.sharepoint.com/sites/Events/Lists/Events/Events%20Calendar.
+1. Navigate to the Events Calendar on the SSW Events SharePoint site, which can be found here: https://sswcom.sharepoint.com/sites/Events/Lists/Events/Events%20Calendar.aspx
 
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/3cf0a39d-849c-492e-8cb8-3dc28c0556f9)
-**Figure: SSW Events Calendar on SharePoint - https://sswcom.sharepoint.com/sites/Events/Lists/Events/Events%20Calendar**
+**Figure: SSW Events Calendar on SharePoint - https://sswcom.sharepoint.com/sites/Events/Lists/Events/Events%20Calendar.aspx**
 
 2. If you don't have access, request access by following the steps in the SugarLearning item: https://my.sugarlearning.com/SSW/items/14302/how-to-request-access-to-various-systems.
 
