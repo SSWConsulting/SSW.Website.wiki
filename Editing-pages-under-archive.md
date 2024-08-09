@@ -21,3 +21,5 @@ then navigate to [SSW.Website-v1-Progress](https://github.com/SSWConsulting/SSW.
 7. If your changes are small, commit directly to main  
 If your changes are big, create a new branch, create a pull request and get it checked by another Dev
 8. Click on "Squash and Merge"
+
+You should see your change in a couple minutes.
