@@ -6,7 +6,7 @@ When we migrated the old SSW Website to the current one, a lot of old rules page
 - ⌛: This content is pending review
 - ❌: This content will not be migrated i.e. it is only stored under it's current /archive route
 
-## Add emojis on old static pages
+## Add emojis on old rule pages
  To add an emoji to an old html static rule stored under [www.ssw.com.au/archive](https://www.ssw.com.au/archive), do the following:
 
 1. Go to the repo where the archived rule is stored: [SSW.Website-v1-Progress](https://github.com/SSWConsulting/SSW.Website-v1-Progress)
