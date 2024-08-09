@@ -22,4 +22,4 @@ then navigate to [SSW.Website-v1-Progress](https://github.com/SSWConsulting/SSW.
 If your changes are big, create a new branch, create a pull request and get it checked by another Dev
 8. Click on "Squash and Merge"
 
-You should see your change in a couple minutes.
+You should see your changes in a couple minutes.
