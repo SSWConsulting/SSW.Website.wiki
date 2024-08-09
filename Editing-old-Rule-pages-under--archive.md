@@ -24,3 +24,10 @@ If your changes are big, create a new branch, create a pull request and get it c
 8. Click on "Squash and Merge"
 
 You should see your changes in a couple minutes.
+
+## Screenshot
+
+Below is an example of some rules that have been updated with an emoji
+
+![image](https://github.com/user-attachments/assets/f5132a69-2670-4f50-a6f5-3ff92b2735d8)
+**Figure: Old rules with emojis added next to their name**
