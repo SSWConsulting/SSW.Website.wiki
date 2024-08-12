@@ -10,7 +10,7 @@
 1. Request access by following this [SugarLearning item](https://my.sugarlearning.com/SSW/items/14302/how-to-request-access-to-various-systems)
 2. Accept invite once SysAdmins have approved (Tip: Ping them to speed them up)
 3. Go to https://app.tina.io/account/settings
-4. Important - Enable `Enable co-authoring` - this is so your change will have your name associated with it
+4. 🚨 Important - Enable `Enable co-authoring` - this is so your change will have your name associated with it
 
 <img width="817" alt="image" src="https://github.com/SSWConsulting/SSW.Website/assets/38869720/2e884d0c-01b4-4373-bdc4-733a4fdf55d3">
 
