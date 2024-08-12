@@ -1,5 +1,6 @@
 ## Context
-When the old SSW Website was migrated to the current one, a lot of old Rules pages have been stored under [www.ssw.com.au/archive](https://www.ssw.com.au/archive) as static html. The content of some of these pages might still be relevant. If some Rules are migrated from the /archive route to [www.ssw.com.au/rules](https://www.ssw.com.au/rules), we need a way to keep track of it. This can be done by adding an emoji in the relevant html Rule name.
+When the old SSW Website V1 was migrated to new SSW Website, a lot of old Rules pages have been stored under [www.ssw.com.au/archive](https://www.ssw.com.au/archive) as static HTML. The content of some of these pages might still be relevant.  
+If some Rules are migrated from [www.ssw.com.au/archive](https://www.ssw.com.au/archive) to [www.ssw.com.au/rules](https://www.ssw.com.au/rules), we need a way to keep track of it. This can be done by adding a note with an emoji in the relevant Rule HTML file.
 
 ## Emojis 
 The emojis that can be used are the following:
