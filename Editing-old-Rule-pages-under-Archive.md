@@ -4,12 +4,6 @@ If some Rules are migrated from [www.ssw.com.au/archive](https://www.ssw.com.au/
 
 ## Emojis 
 The emojis that can be used are the following:
-- ✅: This content has been migrated to [www.ssw.com.au/rules](https://www.ssw.com.au/rules)
-- 🗒️: This content has been archived to [www.ssw.com.au/rules](https://www.ssw.com.au/rules)
-- ⌛: This content is pending review
-- ❌: This content will not be migrated
-
-The emojis should be paired with an informative message:
 - ✅ **Migrated** to {{ LINK TO RULE }}
 - 🗒️ **Archived** to {{ LINK TO RULE }}
 - ⌛ **Pending Review** from {{ REVIEWER NAME }}
@@ -18,7 +12,7 @@ The emojis should be paired with an informative message:
 ## Add emojis to an old static HTML Rule
  To add an emoji to an old static HTML Rule stored under [www.ssw.com.au/archive](https://www.ssw.com.au/archive), do the following:
 
-1. Go to the repo where the archived rule is stored: [SSW.Website-v1-Progress](https://github.com/SSWConsulting/SSW.Website-v1-Progress)
+1. Go to the repo where the archived rules are stored: [SSW.Website-v1-Progress](https://github.com/SSWConsulting/SSW.Website-v1-Progress)
 2. Navigate to the Rule that needs to be edited.  
 💡 Tip: use the page URL to navigate more easily.  
 ✏️ Example: if the Rule is under [www.ssw.com.au/archive/standards/rules/rules-to-better-sql-reporting-services.html](https://www.ssw.com.au/archive/standards/rules/rules-to-better-sql-reporting-services.html)  
