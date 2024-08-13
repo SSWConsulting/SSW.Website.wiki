@@ -10,8 +10,6 @@ The emojis that can be used are the following:
 - ❌ **Not Migrated** because {{ REASON }}
 
 ## Steps to Edit an Old Static HTML Rule
- To edit an old static HTML Rule stored under [www.ssw.com.au/archive](https://www.ssw.com.au/archive), do the following:
-
 1. Go to the repo where the archived rules are stored: [SSW.Website-v1-Progress](https://github.com/SSWConsulting/SSW.Website-v1-Progress)
 2. Navigate to the Rule that needs to be edited.  
 💡 Tip: use the page URL to navigate more easily.  
