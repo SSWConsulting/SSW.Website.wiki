@@ -33,4 +33,4 @@ You should see your changes in a couple minutes.
 Below is an example of updated rules with emojis to help with tracking:
 
 ![image](https://github.com/user-attachments/assets/aed7593c-2ec2-4992-9424-3eb378e2e007)
-**Figure: Old rules stored as HTML under /archive with an added line to help tracking**
+**Figure: Example of old rules stored as HTML under `/archive` with added tracking notes**
