@@ -19,7 +19,7 @@ Navigate to the specific Rule that needs editing.
 then navigate to  
 `SSW.Website-v1-Progress/archive/standards/rules/rules-to-better-sql-reporting-services.html`.   
 ### 3. Edit the File
-In the top-right corner, click the "✏️ Edit this file" button.  
+In the top-right corner, click "✏️ Edit this file".  
 Make your changes, including adding emojis ✅🗒️⌛❌ and relevant details.
 ### 4. Commit Changes
 In the top-right corner, click "Commit changes".  
