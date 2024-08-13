@@ -2,14 +2,14 @@
 When the old SSW Website V1 was migrated to the new SSW Website, many of the old Rules pages were archived as static HTML at [www.ssw.com.au/archive](https://www.ssw.com.au/archive). Some of this content might still be relevant.  
 To keep track of which Rules are migrated from [www.ssw.com.au/archive](https://www.ssw.com.au/archive) to [www.ssw.com.au/rules](https://www.ssw.com.au/rules), we should add a note with an emoji in the relevant Rule's HTML file.
 
-## Emojis 
+## Available Emojis 
 The emojis that can be used are the following:
 - ✅ **Migrated** to {{ LINK TO RULE }}
 - 🗒️ **Archived** to {{ LINK TO RULE }}
 - ⌛ **Pending Review** from {{ REVIEWER NAME }}
 - ❌ **Not Migrated** because {{ REASON }}
 
-## Edit old static HTML Rule
+## Steps to Edit an Old Static HTML Rule
  To edit an old static HTML Rule stored under [www.ssw.com.au/archive](https://www.ssw.com.au/archive), do the following:
 
 1. Go to the repo where the archived rules are stored: [SSW.Website-v1-Progress](https://github.com/SSWConsulting/SSW.Website-v1-Progress)
