@@ -29,7 +29,7 @@ Write a commit message detailing your changes:
 ### 5. Merge Changes
 Click "Squash and Merge."  
 
-You should see your changes in a couple minutes.
+Congratulations 🥳 Your changes should appear in a couple minutes.
 
 ## Screenshot
 Below is an example of updated rules with emojis to help with tracking:
