@@ -9,8 +9,8 @@ The emojis that can be used are the following:
 - ⌛ **Pending Review** from {{ REVIEWER NAME }}
 - ❌ **Not Migrated** because {{ REASON }}
 
-## Add emojis to an old static HTML Rule
- To add an emoji to an old static HTML Rule stored under [www.ssw.com.au/archive](https://www.ssw.com.au/archive), do the following:
+## Edit old static HTML Rule
+ To edit an old static HTML Rule stored under [www.ssw.com.au/archive](https://www.ssw.com.au/archive), do the following:
 
 1. Go to the repo where the archived rules are stored: [SSW.Website-v1-Progress](https://github.com/SSWConsulting/SSW.Website-v1-Progress)
 2. Navigate to the Rule that needs to be edited.  
@@ -18,7 +18,7 @@ The emojis that can be used are the following:
 ✏️ Example: if the Rule is under [www.ssw.com.au/archive/standards/rules/rules-to-better-sql-reporting-services.html](https://www.ssw.com.au/archive/standards/rules/rules-to-better-sql-reporting-services.html)  
 then navigate to [SSW.Website-v1-Progress](https://github.com/SSWConsulting/SSW.Website-v1-Progress) | archive | standards | rules | rules-to-better-sql-reporting-services.html
 3. Click the "✏️ Edit this file" button in the top-right corner
-4. Make changes on the page e.g. add some emojis ✅⌛❌ as shown in [Emoji](#emoji)
+4. Make changes on the page. This is where you can add emojis ✅🗒️⌛❌ and details as shown in the previous section.
 5. Click "Commit changes" in the top-right corner
 6. Write a commit message
 7. If your changes are small, commit directly to main  
