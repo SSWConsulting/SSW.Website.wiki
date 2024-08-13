@@ -18,7 +18,7 @@ The emojis that can be used are the following:
 ✏️ Example: if the Rule is under [www.ssw.com.au/archive/standards/rules/rules-to-better-sql-reporting-services.html](https://www.ssw.com.au/archive/standards/rules/rules-to-better-sql-reporting-services.html)  
 then navigate to [SSW.Website-v1-Progress](https://github.com/SSWConsulting/SSW.Website-v1-Progress) | archive | standards | rules | rules-to-better-sql-reporting-services.html
 3. Click the "✏️ Edit this file" button in the top-right corner
-4. Make changes on the page e.g. add some emojis ✅⌛❌ next to the Rule name
+4. Make changes on the page e.g. add some emojis ✅⌛❌ as shown in [Emoji](#emoji)
 5. Click "Commit changes" in the top-right corner
 6. Write a commit message
 7. If your changes are small, commit directly to main  
