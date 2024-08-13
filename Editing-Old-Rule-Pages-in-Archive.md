@@ -14,8 +14,10 @@ The emojis that can be used are the following:
 Go to the repository where the archived rules are stored: [SSW.Website-v1-Progress](https://github.com/SSWConsulting/SSW.Website-v1-Progress)
 ### 2. Locate the Rule
 Navigate to the specific Rule that needs editing.   
-💡 **Tip:** Use the page URL for easier navigation.  
-For example, if the Rule is at `www.ssw.com.au/archive/standards/rules/rules-to-better-sql-reporting-services.html`, navigate to `SSW.Website-v1-Progress/archive/standards/rules/rules-to-better-sql-reporting-services.html`.   
+💡 **Tip:** Use the page URL for easier navigation e.g. if the Rule is at  
+`https://www.ssw.com.au/archive/standards/rules/rules-to-better-sql-reporting-services.html`  
+then navigate to  
+`SSW.Website-v1-Progress/archive/standards/rules/rules-to-better-sql-reporting-services.html`.   
 ### 3. Edit the File
 Click the "✏️ Edit this file" button in the top-right corner.  
 Make your changes, including adding emojis ✅🗒️⌛❌ and relevant details.
