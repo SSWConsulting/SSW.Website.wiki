@@ -31,5 +31,5 @@ You should see your changes in a couple minutes.
 
 Below is an example of some rules that have been updated with an emoji
 
-![image](https://github.com/user-attachments/assets/f5132a69-2670-4f50-a6f5-3ff92b2735d8)
+![image](https://github.com/user-attachments/assets/aed7593c-2ec2-4992-9424-3eb378e2e007)
 **Figure: Old rules with emojis added next to their name**
