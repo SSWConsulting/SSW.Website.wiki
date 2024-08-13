@@ -16,19 +16,21 @@ Go to the repository where the archived rules are stored: [SSW.Website-v1-Progre
 Navigate to the specific Rule that needs editing.   
 💡 **Tip:** Use the page URL for easier navigation.  
 For example, if the Rule is at `www.ssw.com.au/archive/standards/rules/rules-to-better-sql-reporting-services.html`, navigate to `SSW.Website-v1-Progress | archive | standards | rules | rules-to-better-sql-reporting-services.html`.   
-3. Click the "✏️ Edit this file" button in the top-right corner
-4. Make changes on the page. This is where you can add emojis ✅🗒️⌛❌ and details as shown in the previous section.
-5. Click "Commit changes" in the top-right corner
-6. Write a commit message
-7. If your changes are small, commit directly to main  
-If your changes are big, create a new branch, create a pull request and get it checked by another Dev
-8. Click on "Squash and Merge"
+3. **Edit the File:**  
+Click the "✏️ Edit this file" button in the top-right corner.  
+Make your changes, including adding emojis ✅🗒️⌛❌ and relevant details.
+4. **Commit Changes:**  
+Click "Commit changes" in the top-right corner.  
+Write a commit message detailing your changes:  
+- For small changes, commit directly to the main branch.  
+- For larger changes, create a new branch, open a pull request, and have another developer review it.
+5. **Merge Changes:**  
+Click "Squash and Merge."  
 
 You should see your changes in a couple minutes.
 
 ## Screenshot
-
-Below is an example of some rules that have been updated with an emoji
+Below is an example of updated rules with emojis to help with tracking:
 
 ![image](https://github.com/user-attachments/assets/aed7593c-2ec2-4992-9424-3eb378e2e007)
 **Figure: Old rules stored as HTML under /archive with an added line to help tracking**
