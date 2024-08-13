@@ -32,4 +32,4 @@ You should see your changes in a couple minutes.
 Below is an example of some rules that have been updated with an emoji
 
 ![image](https://github.com/user-attachments/assets/aed7593c-2ec2-4992-9424-3eb378e2e007)
-**Figure: Old rules with an added line to help tracking**
+**Figure: Old rules stored as HTML under /archive with an added line to help tracking**
