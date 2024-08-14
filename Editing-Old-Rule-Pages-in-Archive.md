@@ -32,7 +32,8 @@ Click "Squash and Merge."
 Congratulations 🥳 Your changes should appear in a couple minutes.
 
 ## Screenshot
-Below is an example of updated rules with emojis to help with tracking:
+Below is an example of updated rules with emojis to help with tracking.  
+Link: https://www.ssw.com.au/archive/standards/rules/rules-to-better-sql-reporting-services.html
 
 ![image](https://github.com/user-attachments/assets/aed7593c-2ec2-4992-9424-3eb378e2e007)
 **Figure: Example of old rules stored as HTML under `/archive` with added tracking notes**
