@@ -3,7 +3,7 @@ When the old SSW Website V1 was migrated to the new SSW Website, many of the old
 To keep track of which Rules are migrated from [www.ssw.com.au/archive](https://www.ssw.com.au/archive) to [www.ssw.com.au/rules](https://www.ssw.com.au/rules), we should add a note with an emoji in the relevant Rule's HTML file.
 
 ## Available Emojis 
-The emojis that can be used are the following:
+The emojis - and corresponding text - that can be used are the following:
 - ✅ **Migrated** to {{ LINK TO RULE }}
 - 🗒️ **Archived** to {{ LINK TO RULE }}
 - ⌛ **Pending Review** from {{ REVIEWER NAME }}
