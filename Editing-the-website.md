@@ -1,14 +1,4 @@
-# Adding new presenters
-Data for SSW Employees throughout the website is sourced from Tina. Tne 
-
-There are a number of important fields for presenters:
-
-1. Presenter name 
 # Creating/Editing content on the website
-2. About
-This field will be used to populate the description for the presenter if they present at any User Groups
-![image](https://github.com/user-attachments/assets/81c31f88-ad05-44e5-86f9-d7ca66a287a4)
-
 
 **Watch the demo:**
 <a href="https://youtu.be/K0WVfM7yCKg&t=9s" target="_blank">
@@ -268,6 +258,23 @@ https://youtu.be/lrgF3T7Y0Qs
 **Figure: Select your branch from the list and create the PR**
 
 4. Now, select "Create pull request", and request a reviewer for the PR. Once the PR has been approved, it will be merged into the GitHub repo, and your changes should show up on the website.
+
+
+# Adding New presenters
+Data for SSW Employees throughout the website is sourced from Tina. All of this data is stored in the **Events - Presenters** collection on the sidebar panel. This information doesn't need to be manually updated however as data about the employee is periodically fetched from SSW People.
+
+There are a number of important fields for presenters:
+
+1. Presenter name: Used to display the name of the presenter for user groups, or if they create articles
+
+2. Profile Image: used to display an image of the employee if they create an article
+
+3. About: This field will be used to populate the description for the presenter if they host any User Groups
+
+4. Position: Used in the acknowledgement if the employee creates an article
+
+5. Skills: not currently used on the website
+
 
 # Editing the Megamenu With Visual Editing 
 
