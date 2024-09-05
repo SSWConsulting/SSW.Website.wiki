@@ -1,4 +1,14 @@
+# Adding new presenters
+Data for SSW Employees throughout the website is sourced from Tina. Tne 
+
+There are a number of important fields for presenters:
+
+1. Presenter name 
 # Creating/Editing content on the website
+2. About
+This field will be used to populate the description for the presenter if they present at any User Groups
+![image](https://github.com/user-attachments/assets/81c31f88-ad05-44e5-86f9-d7ca66a287a4)
+
 
 **Watch the demo:**
 <a href="https://youtu.be/K0WVfM7yCKg&t=9s" target="_blank">
