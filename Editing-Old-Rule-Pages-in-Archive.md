@@ -1,5 +1,5 @@
 ## Context
-When the old SSW Website V1 was migrated to the new SSW Website, many of the old Rules pages were archived as static HTML at [www.ssw.com.au/archive](https://www.ssw.com.au/archive). Some of this content might still be relevant.  
+When the oldd SSW Website V1 was migrated to the new SSW Website, many of the old Rules pages were archived as static HTML at [www.ssw.com.au/archive](https://www.ssw.com.au/archive). Some of this content might still be relevant.  
 To keep track of which Rules are migrated from [www.ssw.com.au/archive](https://www.ssw.com.au/archive) to [www.ssw.com.au/rules](https://www.ssw.com.au/rules), we should add a note with an emoji in the relevant Rule's HTML file.
 
 ## Available Emojis 
