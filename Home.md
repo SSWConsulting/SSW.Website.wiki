@@ -10,3 +10,8 @@ It's important to us to have a smooth editing experience that all of our employe
 
 ## Vision
 To be easily editable by anyone and have great SEO
+
+## Tech Stack
+- Next.js
+- TinaCMS
+- GitHub Markdown
