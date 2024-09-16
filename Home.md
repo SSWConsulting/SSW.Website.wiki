@@ -7,3 +7,6 @@ It's important to us to have a smooth editing experience that all of our employe
 
 - Updating the website template is easy!
 - TinaCMS provides our editors with live previews of content changes!
+
+## Vision
+To be easily editable by anyone and have great SEO
