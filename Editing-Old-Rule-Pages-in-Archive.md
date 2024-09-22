@@ -35,5 +35,5 @@ Congratulations 🥳 Your changes should appear in a couple minutes.
 Below is an example of updated rules with emojis to help with tracking.  
 Link: https://www.ssw.com.au/archive/standards/rules/rules-to-better-sql-reporting-services.html
 
-![image](https://github.com/user-attachments/assets/aed7593c-2ec2-4992-9424-3eb378e2e007)
+![image](https://github.com/user-attachments/assets/32f17d60-a2b9-42bc-b13b-31e7915a2107)
 **Figure: Example of old rules stored as HTML under `/archive` with added tracking notes**
