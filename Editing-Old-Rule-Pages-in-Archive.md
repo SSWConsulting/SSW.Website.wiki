@@ -31,8 +31,9 @@ Click "Squash and Merge."
 
 Congratulations 🥳 Your changes should appear in a couple minutes.
 
-## Acknowledgment
-Thank you to Jeoffrey Fischer for creating this page and Brady Strout for reviewing it.
+## Acknowledgments
+Jeoffrey Fischer
+Brady Stroud
 
 ## Screenshot
 Below is an example of updated rules with emojis to help with tracking.  
