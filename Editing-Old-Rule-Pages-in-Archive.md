@@ -32,7 +32,7 @@ Click "Squash and Merge."
 Congratulations 🥳 Your changes should appear in a couple minutes.
 
 ## Acknowledgment
-This page was created by Jeoffrey Fischer and reviewed by Brady Strout.
+Thank you to Jeoffrey Fischer for creating this page and Brady Strout for reviewing it.
 
 ## Screenshot
 Below is an example of updated rules with emojis to help with tracking.  
