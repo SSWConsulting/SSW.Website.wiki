@@ -32,7 +32,7 @@ Click "Squash and Merge."
 Congratulations 🥳 Your changes should appear in a couple minutes.
 
 ## Acknowledgments
-Jeoffrey Fischer
+Jeoffrey Fischer  
 Brady Stroud
 
 ## Screenshot
