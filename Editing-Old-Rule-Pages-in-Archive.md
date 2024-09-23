@@ -35,7 +35,7 @@ Congratulations 🥳 Your changes should appear in a couple minutes.
 Jeoffrey Fischer  
 Brady Stroud
 
-## Screenshot
+## Screenshots
 Below is an example of updated rules with emojis to help with tracking.  
 Link: https://www.ssw.com.au/archive/standards/rules/rules-to-better-sql-reporting-services.html
 
