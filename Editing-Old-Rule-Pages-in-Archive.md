@@ -11,7 +11,7 @@ The emojis - and corresponding text - that can be used are the following:
 
 ## Steps to Edit an Old Static HTML Rule
 ### 1. Access the Repository
-Go to the repository where the archived rules are stored: [SSW.Website-v1-Progress](https://github.com/SSWConsulting/SSW.Website-v1-Progress)
+Go to the repository where the archived rules are stored: [SSW.Website-v1-Archive](https://github.com/SSWConsulting/SSW.Website-v1-archive)
 ### 2. Locate the Rule
 Navigate to the specific Rule that needs editing.   
 💡 **Tip:** Use the page URL for easier navigation e.g. if the Rule is at  
