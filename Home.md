@@ -15,3 +15,4 @@ To be easily editable by anyone and have great SEO
 - Next.js
 - TinaCMS
 - GitHub Markdown
+- Tailwind CSS
