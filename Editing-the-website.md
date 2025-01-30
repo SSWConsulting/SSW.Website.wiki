@@ -1,7 +1,7 @@
 # Creating/Editing content on the website
 
 **Watch the demo:**
-<a href="https://www.youtube.com/watch?v=9rVqqmnysOA" target="_blank">
+<a href="https://www.youtube.com/watch?v=LTjbmr_fU2Q" target="_blank">
 ![image](https://github.com/user-attachments/assets/ce90fa4e-7dc8-406b-8963-ec5897fe929c)
 </a>
 
