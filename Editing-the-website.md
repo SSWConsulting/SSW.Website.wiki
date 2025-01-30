@@ -2,7 +2,6 @@
 
 **Watch the demo:**
 <a href="https://www.youtube.com/watch?v=9rVqqmnysOA" target="_blank">
-![image](https://github.com/SSWConsulting/SSW.Website/assets/71385247/10ebec3f-9108-41b0-9bf4-c572ad1dd1b4)
 </a>
 
 ## Getting Access
