@@ -18,7 +18,7 @@ We've moved all of the events from our SharePoint list into Tina. Therefore, the
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/65635198/96d61321-c63d-4455-ac49-a05038b2a573)
 
 
-3. Fill out all of the relevant fields for the event. Once you've finished editing the event click "Save". There's a lot of fields so feel free to use the [table below](https://github.com/SSWConsulting/SSW.Website/wiki/Editing-Events-using-Tina/#event-field-dictionary) for reference 🙂.
+3. Fill out all of the relevant fields for the event. Once you've finished editing the event click "Save". There's a lot of fields so feel free to use the [table below](https://github.com/SSWConsulting/SSW.Website/wiki/Editing-Events-using-Tina#event-field-dictionary) for reference 🙂.
 
 **Note**: If the event needs to be live streamed let the SSW TV team know you've added the event to the website. They will fill out the livestream URL for the event on the website, you don't need to do it yourself.
 
