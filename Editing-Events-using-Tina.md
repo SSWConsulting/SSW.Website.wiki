@@ -7,7 +7,7 @@ We've moved all of the events from our SharePoint list into Tina. Therefore, the
 
 
 ## Instructions for adding new events
-1. go to ssw.com.au/admin | Events - Calendar
+1. go to **ssw.com.au/admin | Events - Calendar**
 
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/65635198/c33ad917-1a69-4086-96c3-9aec127d6102)
 
@@ -23,11 +23,16 @@ We've moved all of the events from our SharePoint list into Tina. Therefore, the
 **Note**: If the event needs to be live streamed let the SSW TV team know you've added the event to the website. They will fill out the livestream URL for the event on the website, you don't need to do it yourself.
 
 ![image](https://github.com/user-attachments/assets/a9f54b1b-0a01-43e1-857b-985961516a31)
-**Figure: New Event filled out using Tina**
 
-4. Go to [github.com/SSWConsulting/SSW.Website/pulls](https://github.com/SSWConsulting/SSW.Website/pulls) | [branch you created]. Wait for the staging url to appear at the bottom of the page, and then.
 
-![image](https://github.com/SSWConsulting/SSW.Website/assets/65635198/b2352305-96e4-4d87-a994-4101f663c164)
+4. Once you've filled everything out, click the **save** button on the bottom right of the screen. You'll need to fill out a name for your save. This name should roughly describe the changes you're making, It's not an exact science so don't worry too much about it 🙂.
+
+**Note**: The name of your save cannot contain spaces, so use dashes ("-") whenever you need a space.
+![adding new event](https://github.com/user-attachments/assets/e4cf2688-378f-434f-97bc-3eb797ed2092)
+
+4. Go to [github.com/SSWConsulting/SSW.Website/pulls](https://github.com/SSWConsulting/SSW.Website/pulls). You should see a pull request matching the branch name you entered in step 4. 
+
+![image](https://github.com/user-attachments/assets/05162fba-a42b-472a-a6dc-d35a357307b7)
 
 5. Once you're happy with the changes you've made, get your pull request merged and the new event should go live.
 
