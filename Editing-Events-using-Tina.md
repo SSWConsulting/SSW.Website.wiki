@@ -2,7 +2,7 @@ We've moved all of the events from our SharePoint list into Tina. Therefore, the
 
 ## How to video (🕛2m:24s)
 
-[![Video Title](https://img.youtube.com/vi/bhrzB2xGxb8/maxresdefault.jpg)](https://www.youtube.com/watch?v=bhrzB2xGxb8)
+[![Video Title](https://img.youtube.com/vi/bhrzB2xGxb8/hqdefault.jpg)](https://www.youtube.com/watch?v=bhrzB2xGxb8)
 
 
 
@@ -21,6 +21,9 @@ We've moved all of the events from our SharePoint list into Tina. Therefore, the
 3. Fill out all of the relevant fields for the event. Once you've finished editing the event click "Save". There's a lot of fields so feel free to use the [table below](https://github.com/SSWConsulting/SSW.Website/wiki/_new#event-field-dictionary) for reference 🙂.
 
 **Note**: If the event needs to be live streamed let the SSW TV team know you've added the event to the website. They will fill out the livestream URL for the event on the website, you don't need to do it yourself.
+
+![image](https://github.com/user-attachments/assets/a9f54b1b-0a01-43e1-857b-985961516a31)
+**Figure: New Event filled out using Tina**
 
 4. Go to [github.com/SSWConsulting/SSW.Website/pulls](https://github.com/SSWConsulting/SSW.Website/pulls) | [branch you created]. Wait for the staging url to appear at the bottom of the page, and then.
 
