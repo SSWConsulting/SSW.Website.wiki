@@ -58,6 +58,7 @@ On rare occasions you may need to remove events entirely from our website or mak
 4. When you find the event you'd like to modify, scroll to the right and click the three dots on the right of the event.
 5. Click on the three dots and either click **Delete** or **Edit** depending on which action you're trying to perform.
 6. When deleting or creating an event, you'll need to create a new save. You can follow steps **4** through **6** under [Adding new Events](https://github.com/SSWConsulting/SSW.Website/wiki/Editing-Events-using-Tina#adding-new-events) from here to see the event updated or deleted on the live site 🙂
+
 ![deleting an event](https://github.com/user-attachments/assets/e7270627-2f35-48f5-bf50-79ec115a6a79)
 **Figure: Deleting an event in the admin editor**
 
