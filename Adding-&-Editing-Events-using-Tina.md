@@ -1,5 +1,4 @@
-We've moved all of the events from our SharePoint list into Tina. Therefore, the editing workflow for adding new events and editing old ones looks a little bit different now. Please note that 
-
+We've moved all of the events from our SharePoint list into Tina. Therefore, the editing workflow for adding new events and editing old ones looks a little bit different now.
 ## How to video (🕛2m:24s)
 
 [![Video Title](https://img.youtube.com/vi/bhrzB2xGxb8/hqdefault.jpg)](https://www.youtube.com/watch?v=bhrzB2xGxb8)
@@ -22,7 +21,7 @@ We've moved all of the events from our SharePoint list into Tina. Therefore, the
 
 <br>
 
-3. Fill out all of the relevant fields for the event. Once you've finished editing the event click **Save**. There's a lot of fields so feel free to use the [table below](https://github.com/SSWConsulting/SSW.Website/wiki/Editing-Events-using-Tina#event-field-dictionary) for reference 🙂.
+3. Fill out all of the relevant fields for the event. Once you've finished editing the event click **Save**. There's a lot of fields so feel free to use the [table below](https://github.com/SSWConsulting/SSW.Website/wiki/Editing-Events-using-Tina#event-field-dictionary) for reference 🙂. You should be able to add a presenter for the event if they have an SSW Peope profile. However if you do not see the presenter and they're an SSW Employee consult the [Field Table](https://github.com/SSWConsulting/SSW.Website/wiki/Editing-Events-using-Tina#event-field-dictionary) for instructions to add the presenter.
 
 **Note**: If the event needs to be live streamed let the SSW TV team know you've added the event to the website. They will fill out the livestream URL for the event on the website, you don't need to do it yourself.
 
