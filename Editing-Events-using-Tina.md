@@ -1,24 +1,23 @@
-We've moved all of the events from our SharePoint list into Tina. Therefore, the editing workflow for adding new events and editing old ones looks a little bit different now.
+We've moved all of the events from our SharePoint list into Tina. Therefore, the editing workflow for adding new events and editing old ones looks a little bit different now. Please note that 
 
 ## How to video (🕛2m:24s)
 
 [![Video Title](https://img.youtube.com/vi/bhrzB2xGxb8/hqdefault.jpg)](https://www.youtube.com/watch?v=bhrzB2xGxb8)
 
 
-
-## Instructions for adding new events
+## Instructions
+### Adding new Events
 1. go to **ssw.com.au/admin | Events - Calendar**
 
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/65635198/c33ad917-1a69-4086-96c3-9aec127d6102)
 
 
-2. Click on the folder matching the year that you would like to add an event, then click "Add Files". 
+2. Click on the folder matching the year of the event, then click **Add Files**. 
 
-**Note**: For new events the folder name will match the current year.
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/65635198/96d61321-c63d-4455-ac49-a05038b2a573)
 
 
-3. Fill out all of the relevant fields for the event. Once you've finished editing the event click "Save". There's a lot of fields so feel free to use the [table below](https://github.com/SSWConsulting/SSW.Website/wiki/Editing-Events-using-Tina#event-field-dictionary) for reference 🙂.
+3. Fill out all of the relevant fields for the event. Once you've finished editing the event click **Save**. There's a lot of fields so feel free to use the [table below](https://github.com/SSWConsulting/SSW.Website/wiki/Editing-Events-using-Tina#event-field-dictionary) for reference 🙂.
 
 **Note**: If the event needs to be live streamed let the SSW TV team know you've added the event to the website. They will fill out the livestream URL for the event on the website, you don't need to do it yourself.
 
@@ -30,13 +29,25 @@ We've moved all of the events from our SharePoint list into Tina. Therefore, the
 **Note**: The name of your save cannot contain spaces, so use dashes ("-") whenever you need a space.
 ![adding new event](https://github.com/user-attachments/assets/e4cf2688-378f-434f-97bc-3eb797ed2092)
 
-4. Go to [github.com/SSWConsulting/SSW.Website/pulls](https://github.com/SSWConsulting/SSW.Website/pulls). You should see a pull request matching the branch name you entered in step 4. 
+5. Go to [github.com/SSWConsulting/SSW.Website/pulls](https://github.com/SSWConsulting/SSW.Website/pulls). You should see a pull request matching the branch name you entered in step 4. 
 
 ![image](https://github.com/user-attachments/assets/05162fba-a42b-472a-a6dc-d35a357307b7)
 
-5. Once you're happy with the changes you've made, get your pull request merged and the new event should go live.
+6. Get a link to the pull request by right clicking on it and clicking **Copy link address**. To get your changes live on the website ping a member of the SSW Website team with a link to your pull request and ask for it to be reviewed. That team member will check the changes you've made for any errors. If they're happy with your changes they'll push them to production and you'll be able to see them live 🙂.
 
-### Event Field Dictionary
+
+### Editing & deleting existing events
+On rare occasions you may need to remove events entirely from our website or make corrections. The flow for doing this is very similar to how you would add events.
+
+1. Go to www.ssw.com.au/admin
+2. Click **Events - Calendar** in the sidebar
+![deleting an event](https://github.com/user-attachments/assets/e7270627-2f35-48f5-bf50-79ec115a6a79)
+3. Click on the folder matching the year of the event you'd like to delete
+4. When you find the event you'd like to delete, scroll to the right and click the three dots on the right of the event.
+5. Click on the three dots and either click **Delete** or **Edit** depending on which action you're trying to perform
+6. When deleting or creating an event, you'll need to create a new branch. You can follow steps **4** through **6** under [Adding new Events](https://github.com/SSWConsulting/SSW.Website/wiki/Editing-Events-using-Tina#adding-new-events) from here to delete the event on the live site 🙂
+
+## Event Field Dictionary
 
 | Field          | Description                                                                                                                     |
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------- |
