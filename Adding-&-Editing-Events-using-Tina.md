@@ -80,9 +80,11 @@ On rare occasions you may need to remove events entirely from our website or mak
 | Abstract                                    | A short description of the event that will be shown on the user group page |
 | Description                                 | A brief description of the event. Will appear on ssw.com.au/events                                 |
 | Presenters                                  | a list of presenters for the event, including the main presenter. To add more presenters that aren't in the list go **Events - Presenters \| Add Files**. Please note that for user groups the presenter must have the Torso Image filled out in Tina.|
-| Youtube ID                                  |The ID of the Youtube livestream. Leave this blank if the event is not a livestream. This is filled out by the TV Team close to the event starting|
-| Delayed Livestream Start | whether or not the livestream starts immediately at the scheduled time. Will affet how the livestream banner shows the start time |
-| Live Stream Delay  | How long the TV team will play the user group prommo trailer before the livestream. |
+| Presenter Name Override                     | Use this field if the presenter is an external presenter. This will replace the name of all presenter(s) shown on the event listing |
+| Presenter Website                           | This link will wrap the name provided in **Presenter Name Override** if that field has been filled out |
+| Youtube ID                                  |The ID of the YouTube livestream. Leave this blank if the event is not a livestream. This is filled out by the TV Team close to the event starting|
+| Delayed Livestream Start | whether or not the livestream starts immediately at the scheduled time. Will affect how the livestream banner shows the start time |
+| Live Stream Delay  | How long the TV team will play the user group promo trailer before the livestream. |
 | Trailer Video - URL |  A link to the promo video for the event. This is mostly used for User Groups. |
 | Hosted at SSW | Determines how the event will appear on the events page. If this is ticked the location link on events will appear as "SSW Chapel [City]" |
 | Show on SSW Website | Determines whether the event will be shown on the website |
