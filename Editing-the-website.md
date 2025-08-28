@@ -248,8 +248,8 @@ There are a number of important fields for presenters:
 
 2. Fill required fields and click `Save` button
 
-3. Then, navigate to https://www.ssw.com.au/admin/index.html#/~/company/clients and link new case study to `Company List` block
+3. Then, navigate to https://www.ssw.com.au/admin/index.html#/~/company/clients and link new case study to `Client List` block
 
 <img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/326795f6-892b-483e-8634-159f17d62f49" />
 
-**Figure: After adding new case study, we need to link it to `Company List` otherwise it will not appear on website**
+**Figure: After adding new case study, we need to link it to `Client List` otherwise it will not appear on website**
