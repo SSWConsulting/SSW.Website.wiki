@@ -227,11 +227,29 @@ There are a number of important fields for presenters:
 2. Click the home icon in the upper left corner of the page. 
 
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/187804d1-a5bb-4280-bb85-dc884df64b94)
+
 **Figure: the home icon to navigate to the list of data used on the page**
 
 3. Select `content/megamenu/menu.json` from the list. 
 
 ![image](https://github.com/SSWConsulting/SSW.Website/assets/20507092/fe5bb7f2-7797-4c06-aa2c-95096d234747)
+
 **Figure: the list of data that is used on the page** 
 
 4. Now, you can edit items on the menu and see them instantly reflected on the page. 
+
+# Adding New Client Case Study
+
+1. Navigate to https://www.ssw.com.au/admin/index.html#/collections/caseStudy/~ and click `Add File` button
+
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/f5120e42-f089-4764-ae02-403b5afc1169" />
+
+**Figure: Case Studies Page**
+
+2. Fill required fields and click `Save` button
+
+3. Then, navigate to https://www.ssw.com.au/admin/index.html#/~/company/clients and link new case study to `Company List` block
+
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/326795f6-892b-483e-8634-159f17d62f49" />
+
+**Figure: After adding new case study, we need to link it to `Company List` otherwise it will not appear on website**
