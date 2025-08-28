@@ -252,4 +252,4 @@ There are a number of important fields for presenters:
 
 <img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/326795f6-892b-483e-8634-159f17d62f49" />
 
-**Figure: After adding new case study, we need to link it to `Client List` otherwise it will not appear on website**
+**Figure: After adding new case study, we need to link it to `Client List` otherwise it will not appear on the website**
