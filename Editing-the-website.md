@@ -220,7 +220,7 @@ These submissions are added to our mailing list by a Power Automate flow.
 
 <img src="https://github.com/SSWConsulting/SSW.Website/assets/20507092/5c71ad0f-3bad-489d-addf-ed22e179957b" alt="image">
 
-**Figure: adding the newsletter files + information"
+**Figure: adding the newsletter files + information"**
 
 11. Done - your changes will then be reflected on the site!
 
