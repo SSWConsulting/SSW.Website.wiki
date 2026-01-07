@@ -196,7 +196,7 @@ These submissions are added to our mailing list by a Power Automate flow.
 
 <img src="https://github.com/SSWConsulting/SSW.Website/assets/20507092/3f399b01-8765-409f-8604-a0f33b7d6eeb" alt="image">
 
-**Figure: The "Newsletters" collection on the sidebar list
+**Figure: The "Newsletters" collection on the sidebar list**
 
 5. Select the current year from the list of newsletters. 
 
